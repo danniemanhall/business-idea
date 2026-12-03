@@ -1,0 +1,5 @@
+date,STX500,GLD,ETFGGB,source,note
+2026-09-30,13498,,6924.96,stockanalysis.com,month end; ETFGGB dividend-adjusted; GLD not found (gold proxy used)
+2026-10-30,13643,60177,7162,stockanalysis.com,month end; GLD derived from Sharenet 1-month move (-3.31% to 30 Nov close 58185)
+2026-11-13,13755,60800,7186,sharenet.co.za,practice start
+2026-11-30,13725,58185,7447,sharenet.co.za,month end
