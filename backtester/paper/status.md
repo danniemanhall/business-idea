@@ -1,13 +1,14 @@
 # Practice trading status (no real money)
 
-Last close: 2026-12-07 at R102.37
+Last close: 2026-12-08 at R102.81
 Next step: Stay in cash. Buy only if a close falls below R99.15.
-Practice account: R10,263.54 (started with R10,000 on 2026-11-13)
-Buy-and-hold over the same days: R9,727.29
+Practice account: R10,265.39 (started with R10,000 on 2026-11-13)
+Buy-and-hold over the same days: R9,769.10
 Trades so far: 2
 
 | Date | Close | Buy level | Sell level | Rule | Holding | Account |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | R102.81 | R99.15 | R102.51 | OUT | cash | R10,265.39 |
 | 2026-12-07 | R102.37 | R99.15 | R102.53 | OUT | cash | R10,263.54 |
 | 2026-12-04 | R102.55 | R99.16 | R102.58 | OUT | cash | R10,257.99 |
 | 2026-12-03 | R102.69 | R99.17 | R102.64 | OUT | Satrix 40 | R10,313.25 |
