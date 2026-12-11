@@ -1,13 +1,14 @@
 # Practice trading status (no real money)
 
-Last close: 2026-12-09 at R103.74
-Next step: Stay in cash. Buy only if a close falls below R99.15.
-Practice account: R10,267.24 (started with R10,000 on 2026-11-13)
-Buy-and-hold over the same days: R9,857.47
+Last close: 2026-12-10 at R102.67
+Next step: Stay in cash. Buy only if a close falls below R99.14.
+Practice account: R10,269.09 (started with R10,000 on 2026-11-13)
+Buy-and-hold over the same days: R9,755.80
 Trades so far: 2
 
 | Date | Close | Buy level | Sell level | Rule | Holding | Account |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | R102.67 | R99.14 | R102.51 | OUT | cash | R10,269.09 |
 | 2026-12-09 | R103.74 | R99.15 | R102.52 | OUT | cash | R10,267.24 |
 | 2026-12-08 | R102.81 | R99.15 | R102.51 | OUT | cash | R10,265.39 |
 | 2026-12-07 | R102.37 | R99.15 | R102.53 | OUT | cash | R10,263.54 |
